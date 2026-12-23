@@ -7,7 +7,7 @@
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/v/release/GrizzlyKi/anker-solix-x1-modbus-multi10)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/releases)
 [![Downloads](https://img.shields.io/github/downloads/GrizzlyKi/anker-solix-x1-modbus-multi10/total)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/releases)
-**[![HACS Validation](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml/badge.svg)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml)**
+<!--[![HACS Validation](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml/badge.svg)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hacs.yaml)-->
 [![Hassfest](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml/badge.svg)](https://github.com/GrizzlyKi/anker-solix-x1-modbus-multi10/actions/workflows/hassfest.yaml)
 [![License](https://img.shields.io/github/license/GrizzlyKi/anker-solix-x1-modbus-multi10)](LICENSE)
 [![Open in HACS](https://img.shields.io/badge/Open%20in-HACS-41BDF5.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=GrizzlyKi&repository=anker-solix-x1-modbus-multi10&category=integration)
